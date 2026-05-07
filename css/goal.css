@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+
+:root {
+  --main-color: #a141f2;
+  --primarycolor: #dd73f9;
+  --color1: linear-gradient(180deg, #A141F2, #edb9fc);
+  --color2: #E499FA;
+  --color3:#efccfd;
+  --color4: #eeb9fc;
+}
+
+
+.brand-logo {
+    width: 6rem;
+    height: 6rem;
+}
+
+.navbar {
+    background: linear-gradient(180deg, #A141F2, #edb9fc);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 90px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-title {
+    font-weight: bold;
+    font-size: 2.2rem;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    color: #4C0585;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-links a {
+    color: #4C0585;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 10px 10px 10px 10px;
+    border-radius: 80px 20px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #A141F2;
+    transform: scale(1.13);
+    background-color: #ffffff;
+   
+}
+
+.con{
+    background: linear-gradient(rgba(0, 0, 0, 0.033),rgba(0, 0, 0, 0.256)), url('../goal/1.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgb(0, 0, 0);
+    overflow: hidden;
+}
+
+.row{
+    width: 100%;
+    height: 20%;
+    position: relative;
+    
+    background-color: #edb9fc55;
+}
+
+.gallery{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color:  #4C0585;
+    font-size: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.tan{
+    padding: 0px 100px 100px 100px;
+    text-align: center;
+    margin-bottom: 20px;
+    
+}
+
+.con-div{
+    
+    margin-bottom: 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: space-evenly;
+    gap: 60px;
+    padding: 20px;
+}
+
+.box{
+    border: 1px solid #a241f2b8;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    transition: 0.3s ease-in-out;
+    width: 500px;
+    
+}
+
+.box:hover{
+    transform: scale(1.05);
+}
+
+.box img{
+    width: 100%;
+    height: 350px;
+    
+    border-radius: 10px;
+}
+
+.box h1{
+    text-align: center;
+    color: var(--primarycolor);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2rem;
+    margin: 10px 0;
+}
+
+.box p{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.ey h1{
+    font-size: 3rem;
+    color: #4C0585;
+    padding-top: 80px;
+    margin-top: 50px;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 30px;
+}
+
+.wala{
+    width: 100%;
+    height: 100px;
+    background-color: var(--main-color);
+    
+}
+
+
+@media (max-width: 768px) {
+    .navbar{
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .nav-links{
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links a{
+        width: 100%;
+    }
+
+    
+    .con{
+        height: 300px;
+        margin-top: 120px;
+    }
+
+    .gallery{
+        font-size: 2rem;
+        width: 90%;
+        text-align: center;
+    }
+
+    
+    .tan{
+        padding: 20px;
+    }
+
+    .ey h1{
+        font-size: 2.5rem;
+        padding-top: 40px;
+        margin-top: 20px;
+    }
+
+    
+    .con-div{
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 30px;
+        padding: 20px 0;
+    }
+
+    .box{
+        width: 90%;
+        max-width: 500px;
+    }
+
+    .box img{
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .box h1{
+        font-size: 1.5rem;
+    }
+
+    .box p{
+        font-size: 15px;
+    }
+
+   
+    .wala{
+        height: 70px;
+    }
+
+    body {
+    padding-top: 300px; 
+}
+}
+
+.footer{
+    background: linear-gradient(180deg, #A141F2, #edb9fc);
+    padding: 20px;
+    text-align: center;
+}
+
+.footer p{
+    color: #4C0585;
+    font-size: 1rem;
+    font-weight: 600;
+}

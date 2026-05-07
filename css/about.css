@@ -1,0 +1,392 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+    
+}
+
+
+:root {
+  --main-color: #a141f2;
+  --primarycolor: #dd73f9;
+  --color1: linear-gradient(180deg, #A141F2, #edb9fc);
+  --color2: #E499FA;
+  --color3:#efccfd;
+  --color4: #eeb9fc;
+}
+
+
+.brand-logo {
+    width: 6rem;
+    height: 6rem;
+}
+
+.navbar {
+    background: linear-gradient(180deg, #A141F2, #edb9fc);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 90px;
+    
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-title {
+    font-weight: bold;
+    font-size: 2.2rem;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    color: #4C0585;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-links a {
+    color: #4C0585;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 10px 10px 10px 10px;
+    border-radius: 80px 20px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #A141F2;
+    transform: scale(1.13);
+    background-color: #ffffff;
+   
+}
+
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    
+    padding: 150px 150px 150px 150px;
+    background-color: #eed0f782;
+    height: 900px;
+}
+
+.about-img img{
+    width: 25vw;
+    border: 2px solid var(--main-color);
+    border-radius: 50%;
+    box-shadow: 0 0 25px var(--main-color);
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+.about-img img:hover{
+    box-shadow: 0 0 25px var(--main-color)
+                0 0 35px var(--main-color)
+                0 0 45px var(--main-color);
+}
+
+.heading{
+    font-size: 6rem;
+    text-align: left;
+}
+
+.about-content{
+    padding: 0 4rem;
+}
+
+.about-content h2{
+    text-align: left;
+    line-height: 1.2;
+}
+
+.about-content h3{
+    font-size: 3rem;
+}
+
+
+.about-content p{
+    font-size: 1.6rem;
+    margin: 2rem 0 3rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem;
+    background: linear-gradient(180deg, #A141F2, #edb9fc) ;
+    border-radius: 4rem;
+    box-shadow: none;
+    font-size: 1.6rem;
+    color: #ffffff ;
+    text-decoration: none;
+    letter-spacing: 0.1rem;
+    font-weight: 600;
+    transition: 0.3s ease;
+    
+    
+}
+
+.btn:hover {
+    box-shadow: 0 0 1.6rem var(--main-color);
+    
+}
+
+span {
+    color: var(--main-color);
+}
+
+
+
+.how{
+    display: flex;
+    justify-content: center;
+    padding: 100px 50px 50px 50px;
+    
+    background-color: #f4f4f4;
+}
+
+.who{
+    display: flex;
+   
+    padding: 50px 50px 50px 50px;
+    gap: 50px;
+}
+
+.short{
+    
+    padding: 0 50px 50px 50px;
+
+}
+
+.vis img{
+    height: 800px;
+    width: 750px;
+    border-radius: 5px;
+   
+}
+
+.short h1{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    color: #4C0585;
+}
+
+.short p{
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.2;
+    font-size: 1.2rem;
+    text-align: justify;
+}
+
+.wala {
+    background: linear-gradient(#ffffff28, #ffffff28), url('../about/wala.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    width: 100%;
+    height: 500px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   
+    align-items: center;      
+    text-align: center;
+}
+.wala h3{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 3rem;
+    color: #4C0585;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(2, 550px);
+    gap: 40px;
+    justify-content:center;
+    padding: 50px 50px 200px 100px;
+    background-color: #eed0f75e;
+   
+}
+
+.box{
+    background: #f4f4f4;
+    color: var(--main-color);
+    padding: 20px;
+    text-align: left;
+    width: 500px;
+    border: 2px solid var(--main-color);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease-in-out;
+
+}
+
+.box:hover{
+     transform: scale(1.05);
+}
+
+.box p{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #4C0585;
+}
+
+.ey h1{
+    font-size: 5rem;
+    color: #4C0585;
+    padding-top: 200px;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    background-color: #eed0f75e;
+    
+}
+
+.edu{
+    display: flex;
+    justify-content: center;
+    padding: 50px 50px 50px 50px;
+}
+
+.ra{
+    padding: 100px 100px 100px 100px;
+    
+}
+
+.ra h3{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 4rem;
+    margin-bottom: 20px;
+    color: #4C0585;
+
+}
+
+.ra p{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 2rem;
+    font-weight: 550;
+    
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 20px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+    
+    .about {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        padding: 100px 20px;
+    }
+
+    .about-content {
+        padding: 0;
+    }
+
+    .about-img img {
+        width: 70%;
+        margin-top: 20px;
+    }
+
+    
+    .who {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .vis img {
+        width: 100%;
+        height: auto;
+    }
+
+    
+    .container {
+        grid-template-columns: 1fr;   
+        padding: 20px;
+        justify-items: center;
+    }
+
+    .box {
+        width: 90%;
+    }
+
+    
+    .edu {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .ra {
+        padding: 20px;
+    }
+
+    .ra p {
+        font-size: 1.2rem;
+    }
+
+    .ra h3 {
+        font-size: 2.5rem;
+    }
+
+    
+    .wala h3 {
+        font-size: 1.8rem;
+        padding: 20px;
+    }
+
+    
+    .ey h1 {
+        font-size: 2.5rem;
+        padding-top: 100px;
+    }
+
+    body {
+    padding-top: 400px; 
+}
+}
+
+.footer{
+    background: linear-gradient(180deg, #A141F2, #edb9fc);
+    padding: 20px;
+    text-align: center;
+}
+
+.footer p{
+    color: #4C0585;
+    font-size: 1rem;
+    font-weight: 600;
+}
